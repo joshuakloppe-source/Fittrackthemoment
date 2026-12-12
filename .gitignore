@@ -1,0 +1,14 @@
+# Von XcodeGen erzeugt (mit `xcodegen` neu erzeugen)
+*.xcodeproj/
+FitTrack/Info.plist
+FitTrack/FitTrack.entitlements
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+
+# Sonstiges
+.DS_Store
+*.zip

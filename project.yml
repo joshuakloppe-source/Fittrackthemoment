@@ -1,0 +1,39 @@
+name: FitTrack
+options:
+  bundleIdPrefix: de.example
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  FitTrack:
+    type: application
+    platform: iOS
+    sources: [FitTrack]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.example.fittrack
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: FitTrack/Info.plist
+      properties:
+        CFBundleDisplayName: FitTrack
+        UILaunchScreen: {}
+        UIAppFonts: [SpaceGrotesk-Bold.ttf]
+        UIUserInterfaceStyle: Dark
+        NSHealthShareUsageDescription: "FitTrack liest deine Workouts von der Apple Watch (Laufen, Radfahren, Fußball), um deine Fortschritte zu dokumentieren."
+        NSHealthUpdateUsageDescription: "FitTrack kann Trainingseinheiten in Apple Health speichern."
+    entitlements:
+      path: FitTrack/FitTrack.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+  FitTrackTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [FitTrackTests]
+    dependencies:
+      - target: FitTrack
