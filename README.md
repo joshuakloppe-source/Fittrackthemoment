@@ -46,8 +46,8 @@ xcodegen            # erzeugt FitTrack.xcodeproj aus project.yml
 open FitTrack.xcodeproj
 ```
 
-1. In Xcode beim Target *FitTrack* → *Signing & Capabilities* dein Team auswählen
-   (eine kostenlose Apple-ID reicht für dein eigenes iPhone) und die Bundle-ID ändern (z. B. `de.deinname.fittrack`).
+1. Team (`DEVELOPMENT_TEAM`) und Bundle-ID sind in `project.yml` fest eingetragen, die Signierung läuft automatisch.
+   Für ein anderes Apple-Konto dort die eigene Team-ID eintragen.
 2. Die HealthKit-Berechtigung ist schon eingetragen (`FitTrack.entitlements`).
 3. Auf dem **echten iPhone** starten: Der Simulator hat keine Apple-Watch-Daten.
 
