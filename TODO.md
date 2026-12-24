@@ -41,7 +41,7 @@ Ideen zur Umsetzung:
 - Kräftige, kantige Schrift passend zum TM-Logo
 - **Entschieden (24.12.2026): dunkle Variante** – Hintergrund #0A0A0A, Karten #161616 mit feiner Linie, Text #F5F5F5, Rot #E3121E (Text-Rot #FF4B56)
 - Entwurf: Design-Canvas „FitTrack – Design-Entwurf“, Reihe „Version 2 – Schwarz-Weiß-Rot, dunkel“ (Training, Gym-Einheit, Cardio-Detail)
-- Details aus dem Entwurf: Überschriften in Archivo Black/ExtraBold mit rotem Schlusspunkt („Training.“), kleinere Eckenradien (8–10 px), Herzfrequenz-Zonen Grau → Rot, schnellster Split in Rot
+- Details aus dem Entwurf: Überschriften in Archivo Black/ExtraBold mit rotem Schlusspunkt („Training.“). **Der Punkt muss ein echter Kreis sein wie im Logo, kein Satzpunkt aus der Schrift** (der ist in fetten Schriften eckig) → in SwiftUI als `Circle()` hinter dem Text, ca. 0,2 × Schriftgröße, kleinere Eckenradien (8–10 px), Herzfrequenz-Zonen Grau → Rot, schnellster Split in Rot
 
 ## Erledigt
 
