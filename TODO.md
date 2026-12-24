@@ -33,7 +33,14 @@ Ideen zur Umsetzung:
 
 Mit dem aktuellen Design (dunkel, Lime/Orange, Space Grotesk) ist der Nutzer noch nicht ganz zufrieden.
 
-**Offen:** Was genau stört, z. B. Farben, Schrift, Abstände, Aufbau einzelner Screens? Vor der Umsetzung klären, ggf. neuen Entwurf machen. Das neue App-Icon (TM-Logo, schwarz/weiß mit rotem Punkt) könnte als Ausgangspunkt für einen neuen Look dienen.
+**Entscheidung (24.12.2026):** Neues Design passend zum App-Icon in **Schwarz, Weiß und Rot**.
+
+Ideen zur Umsetzung:
+- Lime und Orange ersetzen: Schwarz/Weiß als Grundfarben, Rot (wie der Punkt im Logo) als einziger Akzent, z. B. für Buttons, aktive Tabs und wichtige Kennzahlen
+- Kraft und Cardio dann nicht mehr über die Farbe unterscheiden, sondern über Icons und Beschriftung (oder Rot vs. Grautöne)
+- Kräftige, kantige Schrift passend zum TM-Logo
+- Noch zu klären: heller Hintergrund (wie das Icon) oder dunkler Hintergrund mit weißer Schrift
+- Vor der Umsetzung neuen Design-Entwurf zur Abstimmung machen
 
 ## Erledigt
 
