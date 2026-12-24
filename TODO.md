@@ -39,8 +39,9 @@ Ideen zur Umsetzung:
 - Lime und Orange ersetzen: Schwarz/Weiß als Grundfarben, Rot (wie der Punkt im Logo) als einziger Akzent, z. B. für Buttons, aktive Tabs und wichtige Kennzahlen
 - Kraft und Cardio dann nicht mehr über die Farbe unterscheiden, sondern über Icons und Beschriftung (oder Rot vs. Grautöne)
 - Kräftige, kantige Schrift passend zum TM-Logo
-- Noch zu klären: heller Hintergrund (wie das Icon) oder dunkler Hintergrund mit weißer Schrift
-- Vor der Umsetzung neuen Design-Entwurf zur Abstimmung machen
+- **Entschieden (24.12.2026): dunkle Variante** – Hintergrund #0A0A0A, Karten #161616 mit feiner Linie, Text #F5F5F5, Rot #E3121E (Text-Rot #FF4B56)
+- Entwurf: Design-Canvas „FitTrack – Design-Entwurf“, Reihe „Version 2 – Schwarz-Weiß-Rot, dunkel“ (Training, Gym-Einheit, Cardio-Detail)
+- Details aus dem Entwurf: Überschriften in Archivo Black/ExtraBold mit rotem Schlusspunkt („Training.“), kleinere Eckenradien (8–10 px), Herzfrequenz-Zonen Grau → Rot, schnellster Split in Rot
 
 ## Erledigt
 
